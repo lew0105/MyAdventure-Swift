@@ -16,6 +16,9 @@
 			membershipExceptions = (
 				Info.plist,
 			);
+			platformFiltersByRelativePath = {
+				AdventureViewController.swift = (ios, );
+			};
 			target = 8F31CC292F352EF30095A8BF /* MyAdventure */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
